@@ -114,5 +114,3 @@ Was muss gemacht wersden?
 <img width="1064" height="1307" alt="image" src="https://i.imgur.com/ZVhvlBy.jpeg" />
 
 <img width="1900" height="797" alt="image" src="https://i.imgur.com/ifvoGbU.jpeg" />
-
-<img width="981" height="554" alt="image" src="https://i.imgur.com/kMjF2ir.jpeg" />
